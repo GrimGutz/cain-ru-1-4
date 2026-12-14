@@ -1,0 +1,44 @@
+{
+  "_id": "jJ35292ryIJFBHQV",
+  "name": "Записка и карандаш с привязкой к хронологии",
+  "type": "item",
+  "img": "systems/cain/assets/items/kp.png",
+  "folder": "YG0K5T0RLhEM8BCE",
+  "system": {
+    "description": "<p><i>2 XSX, 1 ОС, расходный.</i></p><p>Лист бумаги и карандаш к нему, устойчивые к эффектам, изменяющим реальность и память. Информацию, записанную на этом листе этим карандашом, нельзя ни изменить, ни удалить. Вмещает лишь несколько предложений. Ластик в комплект не входит.</p><p><i>Регулируемый предмет программы MNEMOSYNE. Вы можете узнать о его существовании, только если вас завербовал или спас агент MNEMOSYNE в поле.</i></p>",
+    "quantity": 1,
+    "weight": 0,
+    "roll": {
+      "diceNum": 1,
+      "diceSize": "d6",
+      "diceBonus": ""
+    },
+    "formula": "",
+    "kitPoint": 1,
+    "scripValue": 2,
+    "type": "Consumable",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2000,
+  "_key": "!items!jJ35292ryIJFBHQV"
+}

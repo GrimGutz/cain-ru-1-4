@@ -1,0 +1,1 @@
+export const TRANSLATION_FILES = ["cain.afflictions.json", "cain.agendas.json", "cain.blasphemies.json", "cain.domains.json", "cain.homebrew.json", "cain.items.json", "cain.sin-marks.json", "cain.virtues.json"];

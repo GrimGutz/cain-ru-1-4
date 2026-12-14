@@ -1,0 +1,36 @@
+{
+  "_id": "PNHQilOxUS4Sl8Ik",
+  "name": "Альбатрос",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/doomed.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Альбатрос",
+    "abilityDescription": "Раз за миссию, бросая кубики на действие, от которого зависит чья-то жизнь или безопасность, вы можете бросить пул дважды и выбрать итог. Если это действие помогает выполнить пункт вашего подхода, сотрите 1 отметку с талисмана XK.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Предвестник"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 20000,
+  "_key": "!items!PNHQilOxUS4Sl8Ik"
+}

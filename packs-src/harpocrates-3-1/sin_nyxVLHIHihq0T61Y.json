@@ -1,0 +1,37 @@
+{
+  "_id": "nyxVLHIHihq0T61Y",
+  "name": "Искривлённая плоть",
+  "type": "affliction",
+  "img": "modules/cain-ru-1-4/assets/sins/butcher.png",
+  "folder": "9rIslUu1exOHGH6X",
+  "system": {
+    "description": "",
+    "afflictionName": "Искривлённая плоть",
+    "afflictionDescription": "Плоть и кости ваших рук (1–2), груди/спины (3–4) или ног (5–6) изуродованы до неузнаваемости. Совершая действие этой частью тела, совершите бросок судьбы. При (1–3) получите 1 грех.",
+    "formula": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "sinType": "butcher"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1000,
+  "_key": "!items!nyxVLHIHihq0T61Y"
+}

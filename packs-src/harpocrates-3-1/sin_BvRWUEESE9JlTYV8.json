@@ -1,0 +1,38 @@
+{
+  "_id": "BvRWUEESE9JlTYV8",
+  "name": "Знакомство с гниющими трупами",
+  "type": "domain",
+  "img": "modules/cain-ru-1-4/assets/sins/butcher.png",
+  "folder": "fINlWxhrGouTSkxk",
+  "system": {
+    "description": "",
+    "sinSource": "butcher",
+    "domainDescription": "Дважды за отдых в качестве хода напряжения или осложнения, когда экзорцисты входят в новую сцену, они могут найти нескольких жертв амальгам мясника, запиханных в тесное пространство, комнату или какой-нибудь отсек.\n\nУвидев их, каждый экзорцист бросает ПСИОНИКУ. При провале он получает недуг «Гемофобия», а затем один раз отметьте талисман напряжения.\n\nРаз за отдых в качестве хода напряжения или осложнения труп, который осматривает экзорцист, оказывается вовсе не трупом, а искажённой амальгамой, поджидающей экзорцистов. Раскрыв себя, она может совершить 1 бесплатную реакцию против экзорцистов, после чего начинается сцена конфликта.",
+    "selectsExorcist": false,
+    "afflictionEffect": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "sinType": "butcher"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 7000,
+  "_key": "!items!BvRWUEESE9JlTYV8"
+}

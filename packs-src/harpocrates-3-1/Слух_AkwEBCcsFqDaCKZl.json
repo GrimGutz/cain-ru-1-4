@@ -1,0 +1,46 @@
+{
+  "_id": "AkwEBCcsFqDaCKZl",
+  "name": "Слух",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/sympathy.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Эрудиция",
+    "powerName": "Слух",
+    "isPassive": false,
+    "keywords": [
+      "в течение всей охоты, 1/отдых"
+    ],
+    "powerDescription": "Чтобы использовать эту силу, скажите человеку в зоне расследования фразу: «Я слышал(а) слух, что _____». Пропуск можно заполнить любыми словами, лишь бы получилось одно предложение.\n\nПосле окончания этой сцены каждый раз, когда вы впервые встречаете другого НПЦ после применения силы, делайте бросок судьбы:\n(1–2): вы не знаете, слышал ли этот человек слух.\n(3–4): этот человек слышал слух, но по своей воле не делится тем, что о нём думает.\n(5+): этот человек слышал слух. Вы получаете +1D к любому броску, чтобы узнать, как он к нему относится, и такие броски никогда не бывают сложными или невозможными.\n\nЕсли первая цель была замкнутой или сдержанной, во всех встречах бросайте кубик судьбы дважды и берите меньший результат. Если же у неё много связей в округе или она разговорчива, бросайте дважды и берите больший.",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "HG0JEvnrQMQ0uUy4",
+      "originalName": "Rumor",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1000000,
+  "_key": "!items!AkwEBCcsFqDaCKZl"
+}

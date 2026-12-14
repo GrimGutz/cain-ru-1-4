@@ -1,0 +1,44 @@
+{
+  "_id": "lckjt1MKmjUkt6RC",
+  "name": "Тайная вечеря",
+  "type": "item",
+  "img": "systems/cain/assets/items/kp.png",
+  "folder": "TVQCut38FAXrA7xB",
+  "system": {
+    "description": "<p><i>Расходный, 1 ОС. Терминал «Слепого глаза», 6 скрипов.</i></p><p>Вы получаете мгновенную смерть без возможности бросить вызов судьбе. Все живые существа забывают о вашем существовании, включая руководство CAIN. Это влечёт КАТАСТРОФИЧЕСКИЕ сюжетные последствия на усмотрение Администратора.</p><p><i>Покупается в терминале «Слепого глаза»: вставьте оккультные предметы общей стоимостью не меньше цены. Остаток скрипа не возвращается.</i></p>",
+    "quantity": 1,
+    "weight": 0,
+    "roll": {
+      "diceNum": 1,
+      "diceSize": "d6",
+      "diceBonus": ""
+    },
+    "formula": "",
+    "kitPoint": 1,
+    "scripValue": 6,
+    "type": "Consumable",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 9000,
+  "_key": "!items!lckjt1MKmjUkt6RC"
+}

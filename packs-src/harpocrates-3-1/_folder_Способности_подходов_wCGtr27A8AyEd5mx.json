@@ -1,0 +1,17 @@
+{
+  "_id": "wCGtr27A8AyEd5mx",
+  "name": "Способности подходов",
+  "type": "Item",
+  "folder": "U8YBSjU2v7kk3AEf",
+  "sorting": "a",
+  "sort": 200000,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "_key": "!folders!wCGtr27A8AyEd5mx"
+}

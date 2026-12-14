@@ -1,0 +1,36 @@
+{
+  "_id": "CXfMCGZexuExAtBA",
+  "name": "Неудовлетворённость",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/hardline.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Неудовлетворённость",
+    "abilityDescription": "При броске всего с 1 успехом вы можете получить 2 стресса, чтобы перебросить весь пул, и обязаны принять второй результат.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Мегера"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 4000,
+  "_key": "!items!CXfMCGZexuExAtBA"
+}

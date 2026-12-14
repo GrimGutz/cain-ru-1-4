@@ -1,0 +1,35 @@
+{
+  "_id": "NFL0LSbLdPEM4iiH",
+  "name": "Переживите что-то ужасное, не цепляясь за реальность.",
+  "type": "agendaTask",
+  "img": "icons/svg/item-bag.svg",
+  "folder": "H242Q3sHWSBqfQ9i",
+  "system": {
+    "description": "",
+    "task": "Переживите что-то ужасное, не цепляясь за реальность.",
+    "isBold": false,
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 10000,
+  "_key": "!items!NFL0LSbLdPEM4iiH"
+}

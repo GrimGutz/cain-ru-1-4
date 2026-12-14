@@ -1,0 +1,46 @@
+{
+  "_id": "MQ8h1Nl5N2sQj63x",
+  "name": "Давление",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/vector.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Волна",
+    "powerName": "Давление",
+    "isPassive": false,
+    "keywords": [
+      "одна сцена, трансмутация, ближняя дистанция"
+    ],
+    "powerDescription": "Вы сгущаете психическую энергию в видимой точке в пределах дистанции и создаёте зону сокрушительной силы. Зона давления занимает до области ½ CAT, а сила давления растёт вместе с давлением текущей охоты. Мощность этой силы всегда равна CAT ½ ДАВЛЕНИЯ + 3, как показано ниже:\n\nДавление: (1–2): огромная. Может сковать движения всех, кто попал в зону, придавливая их к земле.\n(3–4): разрушительная. Может раздавить крупные предметы вроде машин, смертельно ранить людей или нанести урон грехам.\n(5+): подавляющая. Неконтролируемо разрушительная. Оставляет воронки в земле и расплющивает обычных людей.\n\nЕсли применение силы может быть рискованным, неясным или причинить вред, бросьте ПСИОНИКУ на эффект. Получите или дайте +1D следующему союзнику, который этим воспользуется.",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "fmiNhXOp0WKzerDC",
+      "originalName": "Pressure",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 900000,
+  "_key": "!items!MQ8h1Nl5N2sQj63x"
+}

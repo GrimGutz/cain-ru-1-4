@@ -1,0 +1,17 @@
+{
+  "_id": "YG0K5T0RLhEM8BCE",
+  "name": "Снаряжение MNEMOSYNE",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 400000,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "_key": "!folders!YG0K5T0RLhEM8BCE"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "gSyWX8iKIrzqR8gu",
+  "name": "Исповедальня",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/wire.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Свидетельство",
+    "powerName": "Исповедальня",
+    "isPassive": false,
+    "keywords": [
+      "одна сцена, ближняя дистанция, 1/сцену"
+    ],
+    "powerDescription": "Выберите в пределах дистанции человека или экзорциста, который может вас как-то воспринимать. На несколько мгновений вы оба ясно слышите и видите друг друга, независимо от окружения и других психических эффектов. Бросьте ПСИОНИКУ. За каждый успех вы можете задать цели один вопрос из списка, и она чувствует, что должна ответить правдиво, — но может умолчать о чём-то или найти другие лазейки. За каждый кубик без успеха цель задаёт вам вопрос на свой выбор из списка ниже, и вы так же чувствуете, что должны ответить:\n• «Что для вас сейчас по-настоящему важно?»\n• «Как вы ранили того, кого любите?»\n• «Когда и как вы согрешили последний раз?»\n\nСила заканчивается, как только на все вопросы даны ответы. Это может легко менять параметры бросков, например сложность или риск. Получите или дайте +1D к любым действиям, которые используют каждый полученный ответ.",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "2NlokB0F6Pe37MxV",
+      "originalName": "Confessional",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 500000,
+  "_key": "!items!gSyWX8iKIrzqR8gu"
+}

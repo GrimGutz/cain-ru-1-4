@@ -1,0 +1,36 @@
+{
+  "_id": "uLhw5FJgeIJoy96c",
+  "name": "Глубина",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/moth.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Глубина",
+    "abilityDescription": "Получая недуг, сбросьте 1 стресс. Сбросьте ещё 1, если у вас окажется два недуга или больше.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Офелия"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 14000,
+  "_key": "!items!uLhw5FJgeIJoy96c"
+}

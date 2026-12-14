@@ -1,0 +1,38 @@
+{
+  "_id": "c4nlCKRihoNkKbTO",
+  "name": "Тепло на волосок от бойни",
+  "type": "domain",
+  "img": "modules/cain-ru-1-4/assets/sins/butcher.png",
+  "folder": "fINlWxhrGouTSkxk",
+  "system": {
+    "description": "",
+    "sinSource": "butcher",
+    "domainDescription": "Мясник по желанию становится неотличим от обычного человека: в начале миссии он сжимает свою форму в выбранный им облик. Он не может изменить эту форму или выйти из неё, пока на его талисмане казни не отмечено 4 или больше делений. Эта личность может принадлежать одной из жертв мясника или быть совершенно новой. Весь стресс, который мясник наносит реакциями в этой форме, уменьшается на 1, но не ниже 1.\n\nВ этой форме мясник добр, приветлив и нравится другим обычным людям, и после того как экзорцисты его раскроют, убедить остальных, что мясник на самом деле не человек, всегда трудно.",
+    "selectsExorcist": false,
+    "afflictionEffect": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "sinType": "butcher"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1000,
+  "_key": "!items!c4nlCKRihoNkKbTO"
+}

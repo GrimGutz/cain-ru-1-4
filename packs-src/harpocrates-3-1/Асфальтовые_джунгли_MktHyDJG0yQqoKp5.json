@@ -1,0 +1,36 @@
+{
+  "_id": "MktHyDJG0yQqoKp5",
+  "name": "Асфальтовые джунгли",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/shadow.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Асфальтовые джунгли",
+    "abilityDescription": "Впервые встречая человека, о котором вам рассказал прежний НПЦ, получите +1D к первому действию, чтобы наладить с ним контакт или допросить его.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Сыщик"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 33000,
+  "_key": "!items!MktHyDJG0yQqoKp5"
+}

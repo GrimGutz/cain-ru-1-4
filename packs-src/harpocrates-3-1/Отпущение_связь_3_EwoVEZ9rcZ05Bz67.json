@@ -1,0 +1,38 @@
+{
+  "_id": "EwoVEZ9rcZ05Bz67",
+  "name": "Отпущение, связь 3",
+  "type": "bondAbility",
+  "img": "icons/svg/skull.svg",
+  "folder": "KGaV7l39bvrxRxHJ",
+  "system": {
+    "description": "",
+    "bondLevel": 3,
+    "abilityDescription": "Вы можете использовать Гильотину несколько раз за миссию. За каждый раз после первого вы должны пожертвовать одной из оставшихся конечностей на выбор. Если жертвовать больше нечем, после разрешения богохульства ваше тело исчезает. Создайте нового экзорциста.",
+    "isPermanent": true,
+    "requiresPsycheBurst": false,
+    "psycheBurstCost": 0,
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 23000,
+  "_key": "!items!EwoVEZ9rcZ05Bz67"
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "nQ4g0Sf4Izf5ZoFf",
+  "name": "Синхронизация",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/flux.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Врачевание",
+    "powerName": "Синхронизация",
+    "isPassive": false,
+    "keywords": [
+      "мгновенно, ближняя дистанция, 1/сцену"
+    ],
+    "powerDescription": "Вы обращаете поток своих целительских способностей вспять и тянете за оборванные нити, создавая сокрушительные энтропийные раны. Обычные люди мгновенно умирают, а на их телах остаются язвы, порезы или любые раны на ваш выбор. Если цель — сверхъестественное существо, бросьте ПСИОНИКУ на урон: вы разрушаете и раните часть физической формы цели. Сила получает +1D за каждый вопрос, на который вы можете ответить «да» (максимум +3D).\n• Можете ли вы коснуться жизненно важной или значимой для цели части тела?\n• Лечили ли вы цель раньше или применяли к ней целительские способности?\n• Готовы ли вы разорвать себя на куски, чтобы стереть пятно? (Если «да» — получите крючок Некроз)",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "AMQ6f12NAifHB3NL",
+      "originalName": "Synchronize",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 600000,
+  "_key": "!items!nQ4g0Sf4Izf5ZoFf"
+}

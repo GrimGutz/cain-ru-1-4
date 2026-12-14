@@ -1,0 +1,21 @@
+/* Spider and Butcher sin themes: the same rules the CAIN system has for its six sins. */
+
+.brooding-theme.spider { border: 5px #c8f02a solid !important; }
+.spider .brooding-theme .quick-action-text { color: #c8f02a !important; }
+.spider .brooding-theme .talisman-container { background-color: #c8f02a !important; }
+.spider .brooding-theme .quick-action-button { background-color: #c8f02a !important; }
+.spider .attacks-card { background-color: #c8f02a !important; }
+.spider .description-card { background-color: #c8f02a !important; }
+.spider .palace-pressure-card { background-color: #c8f02a !important; }
+.spider .domain-card { background-color: #c8f02a !important; }
+.spider .chat-button { background: linear-gradient(135deg, #c8f02a 0%, #a0c021 100%) !important; }
+
+.brooding-theme.butcher { border: 5px #ff5014 solid !important; }
+.butcher .brooding-theme .quick-action-text { color: #ff5014 !important; }
+.butcher .brooding-theme .talisman-container { background-color: #ff5014 !important; }
+.butcher .brooding-theme .quick-action-button { background-color: #ff5014 !important; }
+.butcher .attacks-card { background-color: #ff5014 !important; }
+.butcher .description-card { background-color: #ff5014 !important; }
+.butcher .palace-pressure-card { background-color: #ff5014 !important; }
+.butcher .domain-card { background-color: #ff5014 !important; }
+.butcher .chat-button { background: linear-gradient(135deg, #ff5014 0%, #cc4010 100%) !important; }

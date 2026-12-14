@@ -1,0 +1,46 @@
+{
+  "_id": "W7sjzqTYbydiPyw9",
+  "name": "Букет",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/flux.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Цветение",
+    "powerName": "Букет",
+    "isPassive": false,
+    "keywords": [
+      "одна сцена, чары, 1/сцену"
+    ],
+    "powerDescription": "Выберите живое существо и стремительно умножьте его органы или конечности. Выберите орган или часть тела (лёгкие, сердце, глаза, руки, ноги, кожу и т. п.) и бросьте 1d6. Выбранный орган или часть тела умножается на результат: новые незаметно и безвредно вырастают внутри цели, на ней или из неё. При 1 выбранная часть вместо этого стремительно разрастается и с силой лопается — бросьте ПСИОНИКУ на урон. Вы можете перебросить этот кубик, потратив дополнительный псионический всплеск, — не больше двух раз.\n\nДополнительные органы или части тела могут легко влиять на параметры бросков, например на сложность или риск (лишняя печень помогает цели перерабатывать яды, лишние сердца позволяют дольше выдерживать физическую нагрузку, лишние глаза улучшают восприятие). Получите или дайте +1D союзнику, который может воспользоваться этой силой. Выращенные так части не могут быть целью сил и эффектов, поглощающих конечности или части тела.",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "jFUVskjuFZ0ItoJ9",
+      "originalName": "Bouquet",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1200000,
+  "_key": "!items!W7sjzqTYbydiPyw9"
+}

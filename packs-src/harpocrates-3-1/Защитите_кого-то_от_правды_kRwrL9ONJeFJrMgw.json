@@ -1,0 +1,35 @@
+{
+  "_id": "kRwrL9ONJeFJrMgw",
+  "name": "Защитите кого-то от правды.",
+  "type": "agendaTask",
+  "img": "icons/svg/item-bag.svg",
+  "folder": "H242Q3sHWSBqfQ9i",
+  "system": {
+    "description": "",
+    "task": "Защитите кого-то от правды.",
+    "isBold": true,
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 35000,
+  "_key": "!items!kRwrL9ONJeFJrMgw"
+}

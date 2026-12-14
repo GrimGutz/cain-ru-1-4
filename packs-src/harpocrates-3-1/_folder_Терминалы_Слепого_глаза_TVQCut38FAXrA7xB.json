@@ -1,0 +1,17 @@
+{
+  "_id": "TVQCut38FAXrA7xB",
+  "name": "Терминалы «Слепого глаза»",
+  "type": "Item",
+  "folder": null,
+  "sorting": "a",
+  "sort": 500000,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "_key": "!folders!TVQCut38FAXrA7xB"
+}

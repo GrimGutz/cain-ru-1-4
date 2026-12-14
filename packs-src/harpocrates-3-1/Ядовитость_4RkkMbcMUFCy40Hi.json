@@ -1,0 +1,36 @@
+{
+  "_id": "4RkkMbcMUFCy40Hi",
+  "name": "Ядовитость",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/hardline.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Ядовитость",
+    "abilityDescription": "+1D к броскам, чтобы запугать персонажа или спорить с ним, если вы уже успешно запугивали его или спорили с ним в прошлой сцене.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Мегера"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
+  "_key": "!items!4RkkMbcMUFCy40Hi"
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "XR7nosAwo0C0UsSI",
+  "name": "Целомудрие",
+  "type": "bond",
+  "img": "icons/svg/shield.svg",
+  "folder": "pEt4XAG0WaNeFEVb",
+  "system": {
+    "description": "",
+    "virtueName": "Сдержанность",
+    "strictures": [
+      "Вы не можете совершать нескромные или непристойные поступки.",
+      "Вы всегда бросаете 0d на действия, из-за которых вы коснулись бы кожи другого экзорциста или человека."
+    ],
+    "abilities": [
+      "gYPZLcbSB8FDW2lY",
+      "A6pLg2wdE0IAY6u1",
+      "mAyX3PNXFLI1hE9Z",
+      "AhwmVj3OP6tqqmnw"
+    ],
+    "highBlasphemy": "HGfVXVgZfX3iAZqV",
+    "highBlasphemyLevel": 1,
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "originalName": "Chastity"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
+  "_key": "!items!XR7nosAwo0C0UsSI"
+}

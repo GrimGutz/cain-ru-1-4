@@ -1,0 +1,44 @@
+{
+  "_id": "JEGpxPZRjmECFj8j",
+  "name": "Хирургия с помощью врачевания и нейропластическая терапия",
+  "type": "item",
+  "img": "systems/cain/assets/items/kp.png",
+  "folder": "YG0K5T0RLhEM8BCE",
+  "system": {
+    "description": "<p><i>3 XSX.</i></p><p>Одобренные Temerity и Castle операция и физиотерапия для устранения необратимых повреждений нервной системы или мозга. Позволяет снять недуг «Рассечённая нервная система». Также увеличивает предел стресса на +1, но только один раз.</p><p><i>Регулируемый предмет программы MNEMOSYNE. Вы можете узнать о его существовании, только если вас завербовал или спас агент MNEMOSYNE в поле.</i></p>",
+    "quantity": 1,
+    "weight": 0,
+    "roll": {
+      "diceNum": 1,
+      "diceSize": "d6",
+      "diceBonus": ""
+    },
+    "formula": "",
+    "kitPoint": 0,
+    "scripValue": 3,
+    "type": "Occult / Medical",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3000,
+  "_key": "!items!JEGpxPZRjmECFj8j"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "04yXb4it7ed7e8vT",
+  "name": "Прямота",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/hardline.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Прямота",
+    "abilityDescription": "1/отдых, когда вы говорите кому-то правду прямо и честно так, что это ранит его чувства, сбросьте 1 грех.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Мегера"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 2000,
+  "_key": "!items!04yXb4it7ed7e8vT"
+}

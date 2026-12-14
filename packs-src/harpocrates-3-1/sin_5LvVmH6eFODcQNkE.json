@@ -1,0 +1,38 @@
+{
+  "_id": "5LvVmH6eFODcQNkE",
+  "name": "Сломанные колёса всё крутятся",
+  "type": "domain",
+  "img": "modules/cain-ru-1-4/assets/sins/spider.png",
+  "folder": "c57ZQNqktot2mIEA",
+  "system": {
+    "description": "",
+    "sinSource": "spider",
+    "domainDescription": "Паук позволяет добыче барахтаться в паутине, всё вернее обрекая её на провал. Заведите талисман «Катастрофа» на 5 делений. Не чаще раза за сцену, когда экзорцист совершает бросок без успехов, паук может отметить его и вызвать дополнительное последствие, связанное с первым. Причиной может стать цепочка событий, связанных с первым броском (шёлк, физически привязанный к окружающим предметам, экзорцист, по незнанию задевший растяжку, и т. п.).\n\nКогда талисман полностью заполнен, связанные события складываются в одну крупную катастрофу масштабом до CAT+1, которую экзорцисты невольно запустили. Она может обрушить важное здание или сооружение или вызвать смертельную аварию среди мирного населения.",
+    "selectsExorcist": false,
+    "afflictionEffect": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "sinType": "spider"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 5000,
+  "_key": "!items!5LvVmH6eFODcQNkE"
+}

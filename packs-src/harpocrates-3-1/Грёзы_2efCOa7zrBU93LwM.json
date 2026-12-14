@@ -1,0 +1,46 @@
+{
+  "_id": "2efCOa7zrBU93LwM",
+  "name": "Грёзы",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/sidewire.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Сон",
+    "powerName": "Грёзы",
+    "isPassive": false,
+    "keywords": [
+      "мгновенно, 1/отдых"
+    ],
+    "powerDescription": "Вы быстро моргаете и переносите часть реальности в своё подсознание, словно её никогда и не было. Выберите любое число предметов, которые видите одновременно, общим размером не больше вашего CAT. Или выберите одного обычного человека, которого видите.\n\nКогда вы моргаете, выбранные цели исчезают из реальности. Обычные люди в той же сцене не сразу задаются вопросом, куда они делись, но отсутствие важного человека или предмета позже может вызвать вопросы.\n\nПоследние 66 секунд добавляются в ваш список снов. Когда этот сон убирают из списка, все предметы и люди возвращаются в реальность туда же, откуда были взяты. Сон сам удаляется из списка при вашем следующем отдыхе или в конце миссии.\n\nПолучите или дайте +1D к следующему броску, который использует эту силу.",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "N9jWNeLeKOFptZXK",
+      "originalName": "Daydream",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 800000,
+  "_key": "!items!2efCOa7zrBU93LwM"
+}

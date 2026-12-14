@@ -1,0 +1,36 @@
+{
+  "_id": "tejlgykCgAULnuiP",
+  "name": "Неприглядность",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/guardian.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Неприглядность",
+    "abilityDescription": "В начале миссии все ваши метки Греха полностью скрыты или замаскированы, и их нельзя раскрыть против вашей воли.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Пуританин"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 40000,
+  "_key": "!items!tejlgykCgAULnuiP"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "ARUQvkfhXdQowXQA",
+  "name": "Сорочье гнездо",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/moth.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Сорочье гнездо",
+    "abilityDescription": "Вы получаете +5 ОС, но каждый раз, когда достаёте предмет из снаряжения, что именно вы достали, решает Администратор.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Офелия"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 12000,
+  "_key": "!items!ARUQvkfhXdQowXQA"
+}

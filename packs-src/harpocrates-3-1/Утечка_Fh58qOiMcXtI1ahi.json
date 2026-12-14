@@ -1,0 +1,46 @@
+{
+  "_id": "Fh58qOiMcXtI1ahi",
+  "name": "Утечка",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/sidewire.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Тайна",
+    "powerName": "Утечка",
+    "isPassive": false,
+    "keywords": [
+      "до следующего отдыха, проклятие, касание, 1/сцену"
+    ],
+    "powerDescription": "Вы прокалываете психику обычного человека и наполняете его разум ложными воспоминаниями. Бросьте 1d3, чтобы определить характер воспоминания: 1): трагедия или потеря огромного масштаба. 2): праздник или радостное событие. 3): миг сильнейшего страха и враждебности. Содержание воспоминания определяете вы, но длиться оно может не больше 66 секунд и всегда должно так или иначе включать вас. Цель верит, что эти воспоминания настоящие.\n\nЛОФТУС: вместо броска вы можете поставить отметку на талисмане Нисхождения и выбрать эффект сами. Если вы уже в Нисхождении, вместо этого получите 2d3 греха.\n\nПолучите или дайте +1D себе или союзнику, который пользуется этой силой. Эта сила может менять параметры бросков, например сложность или риск, и по умолчанию делать некоторые действия сложными. Когда сила заканчивается, воспоминание не исчезает, но цель понимает, что оно в чём-то нелогично или невозможно.",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "y8gcoDUd7fPbnYMe",
+      "originalName": "Leak",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 1100000,
+  "_key": "!items!Fh58qOiMcXtI1ahi"
+}

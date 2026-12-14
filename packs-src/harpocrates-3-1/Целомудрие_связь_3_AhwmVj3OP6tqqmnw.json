@@ -1,0 +1,38 @@
+{
+  "_id": "AhwmVj3OP6tqqmnw",
+  "name": "Целомудрие, связь 3",
+  "type": "bondAbility",
+  "img": "icons/svg/shield.svg",
+  "folder": "KGaV7l39bvrxRxHJ",
+  "system": {
+    "description": "",
+    "bondLevel": 3,
+    "abilityDescription": "Используя Железную деву и ответив «да» на все три вопроса, вы вызываете её именно туда, куда хотите. Если использовать это для атаки, она наносит отметки, равные вашему ½ CAT.",
+    "isPermanent": true,
+    "requiresPsycheBurst": false,
+    "psycheBurstCost": 0,
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3000,
+  "_key": "!items!AhwmVj3OP6tqqmnw"
+}

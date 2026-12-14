@@ -1,0 +1,45 @@
+{
+  "_id": "QFeBiBIZcfVLRFjH",
+  "name": "Прозрение сломленного разума",
+  "type": "blasphemyPower",
+  "img": "icons/svg/eye.svg",
+  "folder": "DfOfDmzx4FQ9Uxgg",
+  "system": {
+    "description": "",
+    "blasphemyType": "Трезвость",
+    "powerName": "Прозрение сломленного разума",
+    "isPassive": true,
+    "keywords": [
+      "постоянно"
+    ],
+    "powerDescription": "Когда вы в полной мере переживаете свою боль, мозг открывает бесконечные пути и возможности: вы видите все пути, на которых умираете, и находите тот, где выживаете.\n\nНа грани смерти вы получаете на 3 стресса меньше от всех источников. Это уменьшение нельзя увеличить никаким способом. Каждый раз, когда вы так уменьшаете урон от враждебного существа, получите 1 грех. Мгновенной смерти на грани смерти не избежать. Все попытки вас воскресить проваливаются. Ясность также получает следующий эффект:\n- Получите талисман «Предвидение» с числом делений, равным числу ваших ранений на момент активации Ясности. Пока сила действует, вы можете отметить этот талисман, чтобы вы или союзник, до которого вы можете дотянуться, избежали любого внешнего источника вреда, уменьшив этот стресс на 3. Когда талисман полностью заполнен, Ясность заканчивается досрочно.",
+    "psycheBurstCost": false,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "isHighBlasphemy": true,
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "originalName": "LUCIDITY OF THE BROKEN MIND"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 11000,
+  "_key": "!items!QFeBiBIZcfVLRFjH"
+}

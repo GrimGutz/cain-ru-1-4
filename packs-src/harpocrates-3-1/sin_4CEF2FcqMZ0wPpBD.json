@@ -1,0 +1,38 @@
+{
+  "_id": "4CEF2FcqMZ0wPpBD",
+  "name": "Серебряные нити без конца",
+  "type": "domain",
+  "img": "modules/cain-ru-1-4/assets/sins/spider.png",
+  "folder": "c57ZQNqktot2mIEA",
+  "system": {
+    "description": "",
+    "sinSource": "spider",
+    "domainDescription": "С ростом давления шёлк паука становится прочнее и острее и смертельно опасным. Теперь шёлк способен мгновенно убить большинство обычных людей, а при давлении 3+ легко режет сталь и другие твёрдые материалы. Когда экзорцисты находятся в гнезде, паук раз за сцену может в качестве угрозы метнуть в них острые как бритва нити.\n\nДАВЛЕНИЕ\n\n(0–2): нанесите 1 стресс всем экзорцистам в сцене.\n\n(3–4): нанесите 2 стресса всем экзорцистам в сцене.\n\n(5+): нанесите 2 стресса всем экзорцистам в сцене. Все экзорцисты получают крючок недуга «Порезы».\n\nВо время сцены конфликта с пауком он может использовать этот домен раз за раунд как реакцию, независимо от результата кубика риска.",
+    "selectsExorcist": false,
+    "afflictionEffect": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "sinType": "spider"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3000,
+  "_key": "!items!4CEF2FcqMZ0wPpBD"
+}

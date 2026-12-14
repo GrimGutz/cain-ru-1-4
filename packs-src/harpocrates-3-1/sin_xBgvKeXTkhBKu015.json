@@ -1,0 +1,38 @@
+{
+  "_id": "xBgvKeXTkhBKu015",
+  "name": "Блюдо из сала и хрящей",
+  "type": "domain",
+  "img": "modules/cain-ru-1-4/assets/sins/butcher.png",
+  "folder": "fINlWxhrGouTSkxk",
+  "system": {
+    "description": "",
+    "sinSource": "butcher",
+    "domainDescription": "Мясник может использовать эту силу домена, только если экзорцисты с ним ещё не сталкивались. Раз за миссию в качестве хода напряжения или осложнения мясник может немедленно появиться в той же сцене, что и экзорцисты, вопреки логике и пространственным границам. Находясь в сцене таким образом, мясник неуязвим для всех видов урона, психических явлений и других эффектов.\n\nОбычно он тратит это время, демонстрируя свои способности: калечит или пытает НПЦ на глазах у экзорцистов или бессмысленно и безжалостно мучает 1 конкретного экзорциста. Выполнив одно из этих действий или совершив ½ CAT+1 реакций (что наступит раньше), он уходит и немедленно исчезает, и обычным образом его не выследить.",
+    "selectsExorcist": false,
+    "afflictionEffect": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "sinType": "butcher"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 3000,
+  "_key": "!items!xBgvKeXTkhBKu015"
+}

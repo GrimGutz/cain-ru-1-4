@@ -1,0 +1,46 @@
+{
+  "_id": "QW5KDUrmDvehUVYr",
+  "name": "Наваждение",
+  "type": "blasphemyPower",
+  "img": "systems/cain/assets/Blasphemies/bind.png",
+  "folder": "d5opoA9T64eE6EnA",
+  "system": {
+    "blasphemyType": "Истерия",
+    "powerName": "Наваждение",
+    "isPassive": false,
+    "keywords": [
+      "в течение всей охоты, проклятие, ближняя дистанция, 1/отдых"
+    ],
+    "powerDescription": "Вы внедряете в убеждения цели одну мысль, которая постепенно перерастает в бред. Предложение строится по образцу ниже, и в оба пропуска вместе можно вписать не больше 3 слов: Твой (твоя, твои) ____ — ____.\nНапример: Твои друзья тебя обманывают. Твоя рука не настоящая. Твой дом горит.\n\nКогда вы впервые внушаете цели эту мысль, та может счесть её невероятной или маловероятной. Когда давление растёт, эта мысль может заставить цель действовать иррационально, будто это несомненная истина.\n\nЕсли вы полностью заполните отметками крючок Отступничество, пока кто-то под действием этой силы, цель (или цели) впадает в настоящую манию и может навредить себе или другим из-за этой мысли. Броски на ближней дистанции от цели по умолчанию становятся рискованными.\n\nЭта сила может легко влиять на параметры бросков, например на сложность и риск.",
+    "psycheBurstCost": true,
+    "psycheBurstNoCost": false,
+    "psycheBurstMultCost": false,
+    "description": "",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff",
+    "isHighBlasphemy": false
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru-1-4": {
+      "blasphemyId": "ACgn3RHYaQzV4ukN",
+      "originalName": "Delude",
+      "source": "Harpocrates Dossier 3.1"
+    },
+    "cain-ru": {
+      "skipTranslation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 100000,
+  "_key": "!items!QW5KDUrmDvehUVYr"
+}

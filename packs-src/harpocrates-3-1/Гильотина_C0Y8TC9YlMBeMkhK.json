@@ -2,7 +2,7 @@
   "_id": "C0Y8TC9YlMBeMkhK",
   "name": "Гильотина",
   "type": "blasphemyPower",
-  "img": "icons/svg/skull.svg",
+  "img": "modules/cain-ru-1-4/assets/virtues/absolution.png",
   "folder": "DfOfDmzx4FQ9Uxgg",
   "system": {
     "description": "",
@@ -18,7 +18,7 @@
     "psycheBurstMultCost": true,
     "isHighBlasphemy": true,
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#ff5500",
     "secondaryColor": "#555555",
     "textColor": "#ffffff"
   },

@@ -2,7 +2,7 @@
   "_id": "Fh58qOiMcXtI1ahi",
   "name": "Утечка",
   "type": "blasphemyPower",
-  "img": "systems/cain/assets/Blasphemies/sidewire.png",
+  "img": "modules/cain-ru-1-4/assets/blasphemies/enigmata.png",
   "folder": "d5opoA9T64eE6EnA",
   "system": {
     "blasphemyType": "Тайна",
@@ -17,7 +17,7 @@
     "psycheBurstMultCost": false,
     "description": "",
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#a087f9",
     "secondaryColor": "#555555",
     "textColor": "#ffffff",
     "isHighBlasphemy": false

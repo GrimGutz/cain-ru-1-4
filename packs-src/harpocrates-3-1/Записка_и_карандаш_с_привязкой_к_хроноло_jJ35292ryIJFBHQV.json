@@ -2,7 +2,7 @@
   "_id": "jJ35292ryIJFBHQV",
   "name": "Записка и карандаш с привязкой к хронологии",
   "type": "item",
-  "img": "systems/cain/assets/items/kp.png",
+  "img": "modules/cain-ru-1-4/assets/items/note.png",
   "folder": "YG0K5T0RLhEM8BCE",
   "system": {
     "description": "<p><i>2 XSX, 1 ОС, расходный.</i></p><p>Лист бумаги и карандаш к нему, устойчивые к эффектам, изменяющим реальность и память. Информацию, записанную на этом листе этим карандашом, нельзя ни изменить, ни удалить. Вмещает лишь несколько предложений. Ластик в комплект не входит.</p><p><i>Регулируемый предмет программы MNEMOSYNE. Вы можете узнать о его существовании, только если вас завербовал или спас агент MNEMOSYNE в поле.</i></p>",
@@ -16,7 +16,7 @@
     "formula": "",
     "kitPoint": 1,
     "scripValue": 2,
-    "type": "Consumable",
+    "type": "Расходный предмет",
     "primaryColor": "#2a2a2a",
     "accentColor": "#ff00ff",
     "secondaryColor": "#555555",

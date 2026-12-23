@@ -2,7 +2,7 @@
   "_id": "AHrA1mKyUGVnD3p5",
   "name": "Напев",
   "type": "blasphemyPower",
-  "img": "systems/cain/assets/Blasphemies/wire.png",
+  "img": "modules/cain-ru-1-4/assets/blasphemies/witness.png",
   "folder": "d5opoA9T64eE6EnA",
   "system": {
     "blasphemyType": "Свидетельство",
@@ -17,7 +17,7 @@
     "psycheBurstMultCost": false,
     "description": "",
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#ffff00",
     "secondaryColor": "#555555",
     "textColor": "#ffffff",
     "isHighBlasphemy": false

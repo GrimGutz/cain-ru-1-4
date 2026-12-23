@@ -2,7 +2,7 @@
   "_id": "AkwEBCcsFqDaCKZl",
   "name": "Слух",
   "type": "blasphemyPower",
-  "img": "systems/cain/assets/Blasphemies/sympathy.png",
+  "img": "modules/cain-ru-1-4/assets/blasphemies/erudition.png",
   "folder": "d5opoA9T64eE6EnA",
   "system": {
     "blasphemyType": "Эрудиция",
@@ -17,7 +17,7 @@
     "psycheBurstMultCost": false,
     "description": "",
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#79dbdd",
     "secondaryColor": "#555555",
     "textColor": "#ffffff",
     "isHighBlasphemy": false

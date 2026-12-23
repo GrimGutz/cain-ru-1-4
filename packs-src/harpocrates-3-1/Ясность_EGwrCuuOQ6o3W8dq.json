@@ -2,7 +2,7 @@
   "_id": "EGwrCuuOQ6o3W8dq",
   "name": "Ясность",
   "type": "blasphemyPower",
-  "img": "icons/svg/eye.svg",
+  "img": "modules/cain-ru-1-4/assets/virtues/sobriety.png",
   "folder": "DfOfDmzx4FQ9Uxgg",
   "system": {
     "description": "",
@@ -18,7 +18,7 @@
     "psycheBurstMultCost": true,
     "isHighBlasphemy": true,
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#ffaa00",
     "secondaryColor": "#555555",
     "textColor": "#ffffff"
   },

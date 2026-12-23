@@ -2,7 +2,7 @@
   "_id": "QW5KDUrmDvehUVYr",
   "name": "Наваждение",
   "type": "blasphemyPower",
-  "img": "systems/cain/assets/Blasphemies/bind.png",
+  "img": "modules/cain-ru-1-4/assets/blasphemies/hysteria.png",
   "folder": "d5opoA9T64eE6EnA",
   "system": {
     "blasphemyType": "Истерия",
@@ -17,7 +17,7 @@
     "psycheBurstMultCost": false,
     "description": "",
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#22c270",
     "secondaryColor": "#555555",
     "textColor": "#ffffff",
     "isHighBlasphemy": false

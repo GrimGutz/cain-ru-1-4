@@ -2,7 +2,7 @@
   "_id": "cclXBJskiHVWoMLC",
   "name": "Липкие перчатки Toad Depot",
   "type": "item",
-  "img": "systems/cain/assets/items/kp.png",
+  "img": "modules/cain-ru-1-4/assets/items/gloves.png",
   "folder": "TVQCut38FAXrA7xB",
   "system": {
     "description": "<p><i>1 ОС. Терминал «Слепого глаза», 4 скрипа.</i></p><p>+1D к броскам, чтобы украсть предметы, удержать что-то или к другим действиям, использующим липкость перчаток. После использования с шансом 1 к 3 накладывают на вас недуг жабы на выбор Администратора.</p><p><i>Покупается в терминале «Слепого глаза»: вставьте оккультные предметы общей стоимостью не меньше цены. Остаток скрипа не возвращается.</i></p>",
@@ -16,7 +16,7 @@
     "formula": "",
     "kitPoint": 1,
     "scripValue": 4,
-    "type": "Occult / Medical",
+    "type": "Оккультизм / медицина",
     "primaryColor": "#2a2a2a",
     "accentColor": "#ff00ff",
     "secondaryColor": "#555555",

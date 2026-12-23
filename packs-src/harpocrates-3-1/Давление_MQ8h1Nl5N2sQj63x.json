@@ -2,7 +2,7 @@
   "_id": "MQ8h1Nl5N2sQj63x",
   "name": "Давление",
   "type": "blasphemyPower",
-  "img": "systems/cain/assets/Blasphemies/vector.png",
+  "img": "modules/cain-ru-1-4/assets/blasphemies/wave.png",
   "folder": "d5opoA9T64eE6EnA",
   "system": {
     "blasphemyType": "Волна",
@@ -17,7 +17,7 @@
     "psycheBurstMultCost": false,
     "description": "",
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#ff6a4c",
     "secondaryColor": "#555555",
     "textColor": "#ffffff",
     "isHighBlasphemy": false

@@ -2,7 +2,7 @@
   "_id": "IeV6X9hwhhR6CeFB",
   "name": "Антимеметическая насадка на оружие",
   "type": "item",
-  "img": "systems/cain/assets/items/kp.png",
+  "img": "modules/cain-ru-1-4/assets/items/bullet.png",
   "folder": "YG0K5T0RLhEM8BCE",
   "system": {
     "description": "<p><i>4 XSX.</i></p><p>Тонкая пластинка стеклоподобного вещества, которую можно навсегда добавить к боеприпасам табельного оружия или к табельному оружию на ваш выбор. Сделана из костей НАДЕЖДЫ 3█. Даёт оружию +2 CAT против угроз, помеченных отделом MNEMOSYNE.</p><p><i>Регулируемый предмет программы MNEMOSYNE. Вы можете узнать о его существовании, только если вас завербовал или спас агент MNEMOSYNE в поле.</i></p>",
@@ -16,7 +16,7 @@
     "formula": "",
     "kitPoint": 0,
     "scripValue": 4,
-    "type": "Possession",
+    "type": "Личные вещи",
     "primaryColor": "#2a2a2a",
     "accentColor": "#ff00ff",
     "secondaryColor": "#555555",

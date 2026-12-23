@@ -1,21 +1,21 @@
-/* Spider and Butcher sin themes: the same rules the CAIN system has for its six sins. */
+/* Spider and Butcher sin themes: the same rules the CAIN system has for its six sins.
+   The colours are the ones the Harpocrates dossier prints these two sins in. */
 
-.brooding-theme.spider { border: 5px #c8f02a solid !important; }
-.spider .brooding-theme .quick-action-text { color: #c8f02a !important; }
-.spider .brooding-theme .talisman-container { background-color: #c8f02a !important; }
-.spider .brooding-theme .quick-action-button { background-color: #c8f02a !important; }
-.spider .attacks-card { background-color: #c8f02a !important; }
-.spider .description-card { background-color: #c8f02a !important; }
-.spider .palace-pressure-card { background-color: #c8f02a !important; }
-.spider .domain-card { background-color: #c8f02a !important; }
-.spider .chat-button { background: linear-gradient(135deg, #c8f02a 0%, #a0c021 100%) !important; }
+.brooding-theme.spider, .domain-card.spider { --cain-ru-sin: #e4f3a0; }
+.brooding-theme.butcher, .domain-card.butcher { --cain-ru-sin: #ff5500; }
 
-.brooding-theme.butcher { border: 5px #ff5014 solid !important; }
-.butcher .brooding-theme .quick-action-text { color: #ff5014 !important; }
-.butcher .brooding-theme .talisman-container { background-color: #ff5014 !important; }
-.butcher .brooding-theme .quick-action-button { background-color: #ff5014 !important; }
-.butcher .attacks-card { background-color: #ff5014 !important; }
-.butcher .description-card { background-color: #ff5014 !important; }
-.butcher .palace-pressure-card { background-color: #ff5014 !important; }
-.butcher .domain-card { background-color: #ff5014 !important; }
-.butcher .chat-button { background: linear-gradient(135deg, #ff5014 0%, #cc4010 100%) !important; }
+/* Actor sheet: the sin type and "brooding-theme" are classes of the same form. */
+.brooding-theme:is(.spider, .butcher) { border: 5px var(--cain-ru-sin) solid !important; }
+.brooding-theme:is(.spider, .butcher) .quick-action-text { color: var(--cain-ru-sin) !important; }
+.brooding-theme:is(.spider, .butcher) :is(.talisman-container, .quick-action-button, .attacks-card, .description-card, .palace-pressure-card) { background-color: var(--cain-ru-sin) !important; }
+.brooding-theme:is(.spider, .butcher) .domain-card:not(.empty) { background-color: var(--cain-ru-sin) !important; }
+
+/* The Spider's colour is too pale for the usual white text. */
+.brooding-theme.spider .quick-action-button { color: #1a1a1a !important; }
+
+/* Domain item sheet: the sin source is a class of the card itself. */
+.domain-card.paper-texture2:is(.spider, .butcher) { background-color: var(--cain-ru-sin) !important; }
+
+/* Blasphemy power panels run from the accent colour to dark grey. White captions get lost on the pale
+   accents (yellow, white, light green), so they get a dark outline. */
+.blasphemy-power-header .header-fields { text-shadow: 0 0 2px #000, 0 0 3px #000, 0 0 4px #000, 0 0 7px #000; }

@@ -19,7 +19,10 @@ CONFIG.CAIN_RU.textOverrides = {
   "You must follow these strictures while attempting to increase your bond level. Breaking a stricture costs": "Соблюдайте эти обеты, чтобы повышать уровень связи. Обет можно нарушить на один бросок, получив",
   "1d3 stress": "2 нелетального стресса",
   "Rules that must be followed while bonding with this virtue. Breaking a stricture costs 1d3 stress.": "Правила, которым нужно следовать при связи с этой добродетелью. Обет можно нарушить на один бросок, получив 2 нелетального стресса.",
-  "are rules that must be followed while bonding. Breaking them costs 1d3 stress.": "нужно соблюдать, пока вы связаны с добродетелью. Обет можно нарушить на один бросок, получив 2 нелетального стресса."
+  "are rules that must be followed while bonding. Breaking them costs 1d3 stress.": "нужно соблюдать, пока вы связаны с добродетелью. Обет можно нарушить на один бросок, получив 2 нелетального стресса.",
+  // The hunt tracker prints the raw sin type.
+  "spider": "паук",
+  "butcher": "мясник"
 };
 
 function isCain() {
@@ -92,6 +95,97 @@ async function importDossierToWorld({ quiet = false } = {}) {
   }
 }
 
+// Pictures, the accent colour and the gear types the dossier items had before 0.4.0. An item that still has
+// one of them gets the new value; anything else was chosen by the user and stays.
+const OLD_IMAGES = new Set([
+  ...["hardline", "moth", "doomed", "shadow", "guardian"].map((name) => `systems/cain/assets/Agendas/${name}.png`),
+  ...["shield", "eye", "skull", "item-bag"].map((name) => `icons/svg/${name}.svg`),
+  "systems/cain/assets/items/kp.png"
+]);
+const DEFAULT_ACCENT_COLOR = "#ff00ff";
+const OLD_GEAR_TYPES = new Set(["Consumable", "Occult / Medical", "Possession"]);
+
+// The system's homebrew library shows its blasphemies and their powers with the icons of unrelated core blasphemies.
+// This file has an icon and a sheet colour for each of them. Foundry itself puts the icons on the library and on
+// everything created from it (module.json, "compendiumArtMappings"); the colour is added here.
+const BLASPHEMY_ART_PATH = `modules/${MODULE_ID}/data/homebrew-art.json`;
+
+Hooks.on("applyCompendiumArt", (_documentClass, source, _pack, art) => {
+  if (art.accent && source.system?.accentColor === DEFAULT_ACCENT_COLOR) source.system.accentColor = art.accent;
+});
+
+// World items keep the id they have in the library, copies on actors keep a link to it.
+const LIBRARY_SOURCE = new RegExp(`^Compendium\\.(?:cain\\.homebrew|${MODULE_ID}\\.harpocrates-3-1)\\.(?:Item\\.)?(\\w+)$`);
+
+function libraryIdOf(item) {
+  return LIBRARY_SOURCE.exec(item._stats?.compendiumSource ?? "")?.[1] ?? item.getFlag("cain", "originWorldId") ?? item.id;
+}
+
+function getBlasphemyArtUpdate(item, art) {
+  const update = {};
+  if (!art) return update;
+  if (item.img === art.old) update.img = art.img;
+  if (item.system?.accentColor === DEFAULT_ACCENT_COLOR) update["system.accentColor"] = art.accent;
+  return update;
+}
+
+function getDossierUpdate(item, original) {
+  const update = {};
+  if (!original || original.type !== item.type) return update;
+  if (OLD_IMAGES.has(item.img) && item.img !== original.img) update.img = original.img;
+  const accent = original.system?.accentColor;
+  if (accent && accent !== DEFAULT_ACCENT_COLOR && item.system?.accentColor === DEFAULT_ACCENT_COLOR) update["system.accentColor"] = accent;
+  if (OLD_GEAR_TYPES.has(item.system?.type) && original.system?.type) update["system.type"] = original.system.type;
+  return update;
+}
+
+async function refreshLibraryItems() {
+  if (!game.user?.isGM) return 0;
+  const documents = (await game.packs.get(PACK_ID)?.getDocuments()) ?? [];
+  const originals = new Map(documents.map((document) => [document.id, document]));
+  const art = Object.assign({}, ...Object.values(await foundry.utils.fetchJsonWithTimeout(BLASPHEMY_ART_PATH)));
+
+  const collectUpdates = (items) => items
+    .map((item) => {
+      const id = libraryIdOf(item);
+      return { ...getDossierUpdate(item, originals.get(id)), ...getBlasphemyArtUpdate(item, art[id]), _id: item.id };
+    })
+    .filter((update) => Object.keys(update).length > 1);
+
+  const worldUpdates = collectUpdates(game.items);
+  if (worldUpdates.length) await Item.updateDocuments(worldUpdates);
+  let refreshed = worldUpdates.length;
+  for (const actor of game.actors) {
+    const updates = collectUpdates(actor.items);
+    if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
+    refreshed += updates.length;
+  }
+  return refreshed;
+}
+
+// Before 0.4.0 a Spider or Butcher had its own portrait but the ogre's token.
+async function refreshSinTokens() {
+  if (!game.user?.isGM) return;
+  const portraits = new Map();
+  for (const actor of game.actors) {
+    const sin = SIN_ACTOR_TYPES.includes(actor.type) ? NEW_SINS[actor.system?.sinType] : null;
+    if (sin && actor.img === sin.img) portraits.set(actor.id, sin.img);
+  }
+  const isStale = (actorId, src) => portraits.has(actorId) && src !== portraits.get(actorId) && isStockSinImage(src);
+
+  const actorUpdates = game.actors
+    .filter((actor) => isStale(actor.id, actor.prototypeToken?.texture?.src))
+    .map((actor) => ({ _id: actor.id, "prototypeToken.texture.src": portraits.get(actor.id) }));
+  if (actorUpdates.length) await Actor.updateDocuments(actorUpdates);
+
+  for (const scene of game.scenes) {
+    const tokenUpdates = scene.tokens
+      .filter((token) => isStale(token.actorId, token.texture?.src))
+      .map((token) => ({ _id: token.id, "texture.src": portraits.get(token.actorId) }));
+    if (tokenUpdates.length) await scene.updateEmbeddedDocuments("Token", tokenUpdates);
+  }
+}
+
 // Runs once per module version. In a new world the system first imports its own libraries in "ready";
 // the blasphemies the new powers belong to come from there, so wait for its flag.
 function scheduleAutoImport() {
@@ -105,6 +199,9 @@ function scheduleAutoImport() {
     started = true;
     try {
       await importDossierToWorld({ quiet: true });
+      const refreshed = await refreshLibraryItems();
+      await refreshSinTokens();
+      if (refreshed) ui.notifications.info(`CAIN RU 1.4 | Значки и цвета обновлены у предметов: ${refreshed}.`);
       await game.settings.set(MODULE_ID, "importedVersion", version);
     } catch (error) {
       console.error("CAIN RU 1.4 | Automatic import failed", error);
@@ -150,6 +247,12 @@ class ImportDossierMenu extends foundry.applications.api.ApplicationV2 {
 /* -------------------------------------------- */
 
 const SIN_ACTOR_TYPES = ["sin", "npc"];
+
+// A picture the system or this module puts on a sin by itself, as opposed to one chosen by the user.
+function isStockSinImage(src) {
+  return !src || src === "icons/svg/mystery-man.svg" || src.startsWith("systems/cain/assets/Sins/")
+    || Object.values(NEW_SINS).some((sin) => sin.img === src);
+}
 
 function knownBiographies(actor) {
   return [actor.system?.appearance, ...Object.values(NEW_SINS).map((sin) => sin.system.biography)]
@@ -254,9 +357,19 @@ Hooks.on("preCreateActor", (actor, data) => {
   for (const key of Object.keys(update)) {
     const path = key.replace(/^system\./, "");
     const given = key === "img" ? data?.img : foundry.utils.getProperty(data?.system ?? {}, path);
-    if (given !== undefined && given !== "" && !(key === "img" && String(given).includes("/Sins/"))) delete update[key];
+    if (given !== undefined && given !== "" && !(key === "img" && isStockSinImage(given))) delete update[key];
   }
+  if (isStockSinImage(actor.prototypeToken?.texture?.src)) update["prototypeToken.texture.src"] = update.img ?? actor.img;
   actor.updateSource(update);
+});
+
+// The system gives every new sin the ogre's token and leaves it there when the sin type changes.
+// Keep the token in step with the portrait until the user puts a picture of their own on either.
+Hooks.on("preUpdateActor", (actor, changes) => {
+  if (!isCain() || !SIN_ACTOR_TYPES.includes(actor.type) || !changes.img) return;
+  if (foundry.utils.hasProperty(changes, "prototypeToken.texture.src")) return;
+  if (!isStockSinImage(changes.img) || !isStockSinImage(actor.prototypeToken?.texture?.src)) return;
+  foundry.utils.setProperty(changes, "prototypeToken.texture.src", changes.img);
 });
 
 Hooks.once("init", () => {
@@ -276,7 +389,7 @@ Hooks.once("init", () => {
     restricted: true
   });
   const module = game.modules.get(MODULE_ID);
-  if (module) module.api = { importDossierToWorld, NEW_SINS };
+  if (module) module.api = { importDossierToWorld, refreshLibraryItems, NEW_SINS };
 });
 
 Hooks.once("ready", () => {

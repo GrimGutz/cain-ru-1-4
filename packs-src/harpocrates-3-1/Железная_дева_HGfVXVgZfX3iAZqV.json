@@ -2,7 +2,7 @@
   "_id": "HGfVXVgZfX3iAZqV",
   "name": "Железная дева",
   "type": "blasphemyPower",
-  "img": "icons/svg/shield.svg",
+  "img": "modules/cain-ru-1-4/assets/virtues/chastity.png",
   "folder": "DfOfDmzx4FQ9Uxgg",
   "system": {
     "description": "",
@@ -18,7 +18,7 @@
     "psycheBurstMultCost": true,
     "isHighBlasphemy": true,
     "primaryColor": "#2a2a2a",
-    "accentColor": "#ff00ff",
+    "accentColor": "#fddff0",
     "secondaryColor": "#555555",
     "textColor": "#ffffff"
   },

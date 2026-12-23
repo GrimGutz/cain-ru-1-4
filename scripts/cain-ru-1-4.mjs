@@ -105,27 +105,28 @@ const OLD_IMAGES = new Set([
 const DEFAULT_ACCENT_COLOR = "#ff00ff";
 const OLD_GEAR_TYPES = new Set(["Consumable", "Occult / Medical", "Possession"]);
 
-// The system's homebrew library shows its blasphemies and their powers with the icons of unrelated core blasphemies.
-// This file has an icon and a sheet colour for each of them. Foundry itself puts the icons on the library and on
-// everything created from it (module.json, "compendiumArtMappings"); the colour is added here.
-const BLASPHEMY_ART_PATH = `modules/${MODULE_ID}/data/homebrew-art.json`;
+// The system's homebrew library shows its blasphemies and agendas with the icons of unrelated core ones, and in the
+// main agenda library most tasks, abilities and the three supplement agendas have no icon but Foundry's grey bag.
+// This file has an icon for each of them and a sheet colour for the blasphemies. Foundry itself puts the icons on the
+// libraries and on everything created from them (module.json, "compendiumArtMappings"); the colour is added here.
+const LIBRARY_ART_PATH = `modules/${MODULE_ID}/data/homebrew-art.json`;
 
 Hooks.on("applyCompendiumArt", (_documentClass, source, _pack, art) => {
   if (art.accent && source.system?.accentColor === DEFAULT_ACCENT_COLOR) source.system.accentColor = art.accent;
 });
 
 // World items keep the id they have in the library, copies on actors keep a link to it.
-const LIBRARY_SOURCE = new RegExp(`^Compendium\\.(?:cain\\.homebrew|${MODULE_ID}\\.harpocrates-3-1)\\.(?:Item\\.)?(\\w+)$`);
+const LIBRARY_SOURCE = new RegExp(`^Compendium\\.(?:cain\\.(?:homebrew|agendas)|${MODULE_ID}\\.harpocrates-3-1)\\.(?:Item\\.)?(\\w+)$`);
 
 function libraryIdOf(item) {
   return LIBRARY_SOURCE.exec(item._stats?.compendiumSource ?? "")?.[1] ?? item.getFlag("cain", "originWorldId") ?? item.id;
 }
 
-function getBlasphemyArtUpdate(item, art) {
+function getLibraryArtUpdate(item, art) {
   const update = {};
   if (!art) return update;
   if (item.img === art.old) update.img = art.img;
-  if (item.system?.accentColor === DEFAULT_ACCENT_COLOR) update["system.accentColor"] = art.accent;
+  if (art.accent && item.system?.accentColor === DEFAULT_ACCENT_COLOR) update["system.accentColor"] = art.accent;
   return update;
 }
 
@@ -143,12 +144,12 @@ async function refreshLibraryItems() {
   if (!game.user?.isGM) return 0;
   const documents = (await game.packs.get(PACK_ID)?.getDocuments()) ?? [];
   const originals = new Map(documents.map((document) => [document.id, document]));
-  const art = Object.assign({}, ...Object.values(await foundry.utils.fetchJsonWithTimeout(BLASPHEMY_ART_PATH)));
+  const art = Object.assign({}, ...Object.values(await foundry.utils.fetchJsonWithTimeout(LIBRARY_ART_PATH)));
 
   const collectUpdates = (items) => items
     .map((item) => {
       const id = libraryIdOf(item);
-      return { ...getDossierUpdate(item, originals.get(id)), ...getBlasphemyArtUpdate(item, art[id]), _id: item.id };
+      return { ...getDossierUpdate(item, originals.get(id)), ...getLibraryArtUpdate(item, art[id]), _id: item.id };
     })
     .filter((update) => Object.keys(update).length > 1);
 

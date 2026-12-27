@@ -1,0 +1,36 @@
+{
+  "_id": "WRNyEOMCWafByOKm",
+  "name": "*Правило подхода",
+  "type": "agendaAbility",
+  "img": "systems/cain/assets/Agendas/doomed.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "*Правило подхода",
+    "abilityDescription": "Этот подход можно взять, только если у вас есть метка Греха. Если это ваш первый подход, вы можете начать с меткой Греха на свой выбор (выбираете только место, способность всё равно определяет бросок 1d6).",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "CAIN 1.4",
+      "agenda": "Обречённый"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 62000,
+  "_key": "!items!WRNyEOMCWafByOKm"
+}

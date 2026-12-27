@@ -1,0 +1,36 @@
+{
+  "_id": "edGjpVLAUbHof1Kk",
+  "name": "*Правило подхода",
+  "type": "agendaAbility",
+  "img": "modules/cain-ru-1-4/assets/agendas/zealot.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "*Правило подхода",
+    "abilityDescription": "За экзорцистами с этим подходом SEER ведёт усиленное наблюдение. Отложите талисман из 6 делений «Апофеоз». Экзорцист может заполнять его, планируя побег из CAIN, или полностью игнорировать. Когда талисман заполнится, ПРАВОСУДИЕ либо казнит экзорциста, либо экзорцист перебегает в U//H. Создайте нового экзорциста.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Фанатик"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 54000,
+  "_key": "!items!edGjpVLAUbHof1Kk"
+}

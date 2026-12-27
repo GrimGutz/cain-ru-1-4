@@ -1,0 +1,36 @@
+{
+  "_id": "Oeh5rb8bNJy7EDL3",
+  "name": "Конец смены",
+  "type": "agendaAbility",
+  "img": "modules/cain-ru-1-4/assets/agendas/drudge.png",
+  "folder": "wCGtr27A8AyEd5mx",
+  "system": {
+    "description": "",
+    "abilityName": "Конец смены",
+    "abilityDescription": "Когда сцена конфликта разрешается, вы можете сразу потратить сколько угодно псионических всплесков и сбросить 1d3 греха за каждый.",
+    "primaryColor": "#2a2a2a",
+    "accentColor": "#ff00ff",
+    "secondaryColor": "#555555",
+    "textColor": "#ffffff"
+  },
+  "effects": [],
+  "flags": {
+    "cain-ru": {
+      "skipTranslation": true
+    },
+    "cain-ru-1-4": {
+      "source": "Harpocrates Dossier 3.1",
+      "agenda": "Трудяга"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "cain",
+    "systemVersion": "1.3.26"
+  },
+  "ownership": {
+    "default": 0
+  },
+  "sort": 57000,
+  "_key": "!items!Oeh5rb8bNJy7EDL3"
+}

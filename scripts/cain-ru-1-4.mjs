@@ -1,6 +1,7 @@
 import { SIN_OVERRIDES } from "../data/sins.mjs";
 import { TRANSLATION_FILES } from "../data/files.mjs";
 import { NEW_SINS } from "../data/new-sins.mjs";
+import { AGENDA_ABILITIES } from "../data/agenda-abilities.mjs";
 
 const MODULE_ID = "cain-ru-1-4";
 const PACK_ID = `${MODULE_ID}.harpocrates-3-1`;
@@ -87,12 +88,36 @@ async function importDossierToWorld({ quiet = false } = {}) {
     }
   }
 
-  if (toCreate.length || linked || !quiet) {
-    ui.notifications.info(`CAIN RU 1.4 | Досье Харпократа 3.1: добавлено предметов ${toCreate.length}, новых сил привязано к богохульствам ${linked}.`);
+  const agendas = await updateWorldAgendas();
+  if (toCreate.length || linked || agendas || !quiet) {
+    ui.notifications.info(`CAIN RU 1.4 | Досье Харпократа 3.1: добавлено предметов ${toCreate.length}, новых сил привязано к богохульствам ${linked}, подходов приведено к книге ${agendas}.`);
   }
   if (missingBlasphemies.size) {
     ui.notifications.warn(`CAIN RU 1.4 | Не найдены богохульства в мире: ${Array.from(missingBlasphemies).join(", ")}. Импортируйте библиотеку «Хоумбрю» системы с сохранением ID.`);
   }
+}
+
+// The system's agendas come from an older dossier: some abilities were replaced in 3.1, passives and special rules are
+// missing. A list nobody has changed becomes the list of the book; in a changed one only the difference is applied.
+// Abilities a character has already taken are stored on the character and stay there.
+function getBookAbilities(current, { old, abilities }) {
+  if (current.length === old.length && old.every((id) => current.includes(id))) return abilities;
+  const kept = current.filter((id) => !old.includes(id) || abilities.includes(id));
+  return [...kept, ...abilities.filter((id) => !old.includes(id) && !kept.includes(id))];
+}
+
+async function updateWorldAgendas() {
+  const updates = [];
+  for (const item of game.items) {
+    const change = item.type === "agenda" ? AGENDA_ABILITIES[libraryIdOf(item)] : null;
+    // Without the new items (deleted, or a library of an older version) the old list stays whole.
+    if (!change?.abilities.every((id) => change.old.includes(id) || game.items.has(id))) continue;
+    const current = Array.from(item.system?.abilities ?? []);
+    const next = getBookAbilities(current, change);
+    if (next.join() !== current.join()) updates.push({ _id: item.id, "system.abilities": next });
+  }
+  if (updates.length) await Item.updateDocuments(updates);
+  return updates.length;
 }
 
 // Pictures, the accent colour and the gear types the dossier items had before 0.4.0. An item that still has
@@ -113,6 +138,8 @@ const LIBRARY_ART_PATH = `modules/${MODULE_ID}/data/homebrew-art.json`;
 
 Hooks.on("applyCompendiumArt", (_documentClass, source, _pack, art) => {
   if (art.accent && source.system?.accentColor === DEFAULT_ACCENT_COLOR) source.system.accentColor = art.accent;
+  const change = AGENDA_ABILITIES[source._id];
+  if (change && source.system?.abilities) source.system.abilities = [...change.abilities];
 });
 
 // World items keep the id they have in the library, copies on actors keep a link to it.
